@@ -16,7 +16,7 @@ library(gtsummary)
 library(flextable)
 
 ########################################
-# Load cleaned data-set
+# Load cleaned dataset
 ########################################
 
 data_clean <- readRDS("data/cleaned/data_clean.rds")
@@ -74,7 +74,7 @@ ft <- as_flex_table(table1)
 
 save_as_docx(
   "Table 1" = ft,
-  path = "tables/Table1.docx"
+  path = "tables/table1.docx"
 )
 
-#Message("Table 1 successfully created and saved to 'tables/Table1.docx'")
+message("Table 1 successfully created and saved to 'tables/table1.docx'")

@@ -10,6 +10,14 @@
 #Load required packages
 library(dplyr)
 
+
+##############################################
+# Load raw dataset
+##############################################
+
+data <- read.csv("data/raw/diabetes_binary_health_indicators_BRFSS2015.csv")
+
+
 ##############################################
 # Missing Values
 ##############################################
@@ -56,12 +64,55 @@ table(data$GenHlth)
 ###########################################
 
 summary(data$BMI)
-hist(data$BMI)
-boxplot(data$BMI)
+
+#Histogram
+png(
+  "figures/figure2_bmi_histogram.png",
+  width = 800,
+  height = 600
+)
+
+  hist(
+    data$BMI,
+    main = "Distribution of Body Mass Index",
+    xlab = "BMI",
+    col = "lightblue",
+    border = "white"
+)
+
+  dev.off()
 
 
+#Boxplot
+ 
+  png(
+   "figures/figure3_bmi_boxplot.png",
+   width = 800,
+   height = 600
+ )
+ 
+   boxplot(
+  data$BMI,
+  main = "Boxplot of Body Mass Index",
+  ylab = "BMI",
+  col = "lightgreen"
+) 
+
+dev.off()
+   
 ##########################################
 # Save cleaned workspace
 ##########################################
 
-save(data, file = "data/data_checked.rds")
+save(data, file = "data/data_checked.RData")
+
+
+##########################################
+# Validate saved data
+##########################################
+
+load("data/data_checked.RData")
+
+str(data)
+
+message("Data quality assessment completed successfully.")

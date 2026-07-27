@@ -6,17 +6,29 @@
 # Date: July 2026
 ###########################################################
 
+##############################
 # Load required package
+##############################
+
 library(readr)
 
-# Import data-set
+
+##############################
+# Import raw dataset
+##############################
+
 data <- read.csv(
-  "data/diabetes_binary_health_indicators_BRFSS2015.csv"
+  "data/raw/diabetes_binary_health_indicators_BRFSS2015.csv"
   )
 
-#Inspect data-set
+##############################
+#Inspect dataset
+##############################
+
 dim(data)
 str(data)
 names(data)
 summary(data)
 head(data)
+
+message("Raw dataset imported successfully.")
