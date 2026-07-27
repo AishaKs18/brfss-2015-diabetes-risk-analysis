@@ -132,3 +132,22 @@ To reproduce this analysis:
 Public Health Researcher | Epidemiologist | Health Data Analyst
 
 GitHub: https://github.com/AishaKs18
+
+
+# Figures
+
+## ROC Curve
+
+The ROC curve below illustrates the performance of the multivariable logistic regression model used to predict diabetes status.
+
+![ROC Curve](Figures/Figure1_ROC_Curve.png)
+
+## BMI Distribution
+
+Histogram of Body Mass Index (BMI) among study participants.
+
+![BMI Histogram](Figures/Figure2_BMI_Histogram.png)
+
+Boxplot showing the distribution of BMI.
+
+![BMI Boxplot](Figures/Figure3_BMI_Boxplot.png)
