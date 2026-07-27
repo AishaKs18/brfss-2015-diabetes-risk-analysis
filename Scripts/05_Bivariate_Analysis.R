@@ -54,7 +54,7 @@ ft2 <- as_flex_table(table2)
 
 save_as_docx(
   "Table 2" = ft2,
-  path = "tables/Table2.docx"
+  path = "tables/table2.docx"
 )
 
-message("Table 2 successfully created and saved to 'tables/Table2.docx'")
+message("Table 2 successfully created and saved to 'tables/table2.docx'")

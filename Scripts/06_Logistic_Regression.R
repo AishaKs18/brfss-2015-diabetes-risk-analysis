@@ -81,8 +81,8 @@ reg_table
 ft_reg <- as_flex_table(reg_table)
 save_as_docx(
   "Table 3. Multivariable Logistic Regression of Factors Associated with Diabetes" = ft_reg,
-  path = "tables/Table3.docx"
+  path = "tables/table3.docx"
 )
 
 
-message("Table 3 successfully created and saved as 'tables/Table3.docx'")
+message("Table 3 successfully created and saved as 'tables/table3.docx'")

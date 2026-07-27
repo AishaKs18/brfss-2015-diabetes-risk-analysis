@@ -61,7 +61,7 @@ roc_curve <- roc(
   fitted(model2)
 )
 
-png("figures/Figure1_ROC_Curve.png", width = 800, height = 600)
+png("figures/figure1_ROC_Curve.png", width = 800, height = 600)
 
 plot(
   roc_curve,

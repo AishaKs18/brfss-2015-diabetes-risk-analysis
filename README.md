@@ -89,7 +89,7 @@ BRFSS-2015-Diabetes-Risk-Analysis/
 ├── .gitignore
 └── Project BRFSS.Rproj
 
-
+The figures/ folder contains plots generated automatically by the analysis scripts, including the BMI histogram, BMI boxplot, and ROC curve.
 ---
 
 ## Key Findings

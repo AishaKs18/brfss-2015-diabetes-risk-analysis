@@ -1,13 +1,20 @@
 ##############################################################
 # Project: BRFSS 2015 Health Indicators
 # Script: 03_Data_Preparation.R
-# Purpose: Re-code variables and prepare data-set for analysis
+# Purpose: Recode variables and prepare dataset for analysis.
 # Author: Aishat Temitope Kasali
 # Date: July 2026
 #############################################################
 
 #Load required packages
 library(dplyr)
+
+#######################################################
+# Load checked dataset
+#######################################################
+
+load("data/data_checked.RData")
+
 
 #######################################################
 # Re-code binary variables
@@ -38,7 +45,7 @@ data_clean <- data %>%
 
 
 #####################################################
-# Re-code sex
+# Recode sex
 #####################################################
 
 data_clean <- data_clean %>%
@@ -52,7 +59,7 @@ data_clean <- data_clean %>%
 
 
 ####################################################
-# Re code general health
+# Recode general health
 ####################################################
 
 data_clean <- data_clean %>%
@@ -66,7 +73,7 @@ data_clean <- data_clean %>%
 
 
 ###################################################
-# Re-code Age
+# Recode Age
 ###################################################
 
 data_clean <- data_clean %>%
@@ -95,7 +102,7 @@ data_clean <- data_clean %>%
 
 
 ####################################################
-# Re-code Education
+# Recode Education
 ####################################################
 
 data_clean <- data_clean %>%
@@ -117,7 +124,7 @@ data_clean <- data_clean %>%
 
 
 ##################################################
-# Re-code Income
+# Recode Income
 ##################################################
 
 data_clean <- data_clean %>%
@@ -141,7 +148,7 @@ data_clean <- data_clean %>%
 
 
 #############################################
-# Validate re-coding
+# Validate recoding
 #############################################
 
 str(data_clean)
@@ -154,12 +161,18 @@ levels(data_clean$Income)
 
 
 ############################################
-# Save cleaned data set
+# Save cleaned dataset
 ############################################
 
 saveRDS(data_clean,"data/cleaned/data_clean.rds")
 
 
+############################################
+# Validate saved dataset
+############################################
 
+data_clean_check <- readRDS("data/cleaned/data_clean.rds")
 
+str(data_clean_check)
 
+message("Cleaned dataset seved successfully.")
