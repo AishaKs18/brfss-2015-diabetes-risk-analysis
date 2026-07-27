@@ -53,7 +53,7 @@ table2
 ft2 <- as_flex_table(table2)
 
 save_as_docx(
-  "Table 2" = ft2,
+  "Table 2. Bivariate Analysis of Participant Characteristics by Diabetes Status" = ft2,
   path = "tables/table2.docx"
 )
 

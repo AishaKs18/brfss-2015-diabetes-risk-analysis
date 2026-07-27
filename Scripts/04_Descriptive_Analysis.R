@@ -72,9 +72,14 @@ table1
 
 ft <- as_flex_table(table1)
 
+ft <- set_caption(
+  ft,
+  caption = "Table 1. Baseline Characteristics of Study Participants"
+)
+
 save_as_docx(
   "Table 1" = ft,
-  path = "tables/table1.docx"
+  path = "tables/Table1.docx"
 )
 
 message("Table 1 successfully created and saved to 'tables/table1.docx'")
