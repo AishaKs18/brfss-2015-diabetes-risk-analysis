@@ -146,8 +146,8 @@ The ROC curve below illustrates the performance of the multivariable logistic re
 
 Histogram of Body Mass Index (BMI) among study participants.
 
-![BMI Histogram](figures/Figure2_BMI_Histogram.png)
+![BMI Histogram](Figures/figure2_bmi_histogram.png)
 
 Boxplot showing the distribution of BMI.
 
-![BMI Boxplot](figures/figure3_BMI_Boxplot.png)
+![BMI Boxplot](Figures/figure3_bmi_boxplot.png)
